@@ -19,15 +19,14 @@ The kit's icon belongs to the MCCE icon family. The family starts from the organ
 
 - `deck-kit-icon.svg`: the source.
 - `deck-kit-icon.png`: 1024 px, made from the source.
-- `social-preview.png`: 1280 × 640, for the repository's social preview (Settings, General, Social preview). It is `../media/hero.png` on a cream band.
+- `social-preview.png`: 1280 × 640, for the repository's social preview (Settings, General, Social preview): the icon, the name and the one-line summary, on the same card as the other repositories in the organization.
 
 The icon is for the kit's own identity: the README, the repository and the organization. It is not part of a deck. Decks built from this template carry no favicon, so a talk shows nothing of the kit in the room.
 
-To remake the PNGs after changing the source or the hero:
+To remake the icon PNG after changing the source:
 
 ```sh
 rsvg-convert -w 1024 docs/brand/deck-kit-icon.svg -o docs/brand/deck-kit-icon.png
-magick docs/media/hero.png -resize 1220x -background '#fff7e8' -gravity center -extent 1280x640 docs/brand/social-preview.png
 ```
 
-`pnpm media` re-renders `hero.png`, which shows the icon beside the eyebrow.
+The README header shows the icon above the name; `pnpm media` re-renders `hero.png`, the picture below it.

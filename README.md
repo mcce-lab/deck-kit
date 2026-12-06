@@ -1,23 +1,26 @@
 <p align="center">
-  <img src="docs/media/hero.png" alt="deck-kit: write slides as HTML, present with a synced presenter view, ship one file that runs with the network off" width="100%">
+  <img src="docs/brand/deck-kit-icon.svg" alt="The kit's icon: a slide joined to four coloured nodes, with a play mark in the corner" width="144" height="144">
+</p>
+
+<h1 align="center">deck-kit</h1>
+
+<p align="center">
+  Write slides as HTML, present with a synced presenter view, and ship one file that runs with the network off.
 </p>
 
 <p align="center">
-  <a href="#start-a-new-talk"><b>Start a new talk</b></a> ·
+  <a href="https://github.com/new?template_name=deck-kit&template_owner=mcce-lab"><b>Use this template</b></a> ·
+  <a href="#start-a-new-talk">Start a new talk</a> ·
   <a href="#examples">Examples</a> ·
   <a href="#features">Features</a> ·
   <a href="#keys">Keys</a> ·
-  <a href="#on-the-day">On the day</a> ·
   <a href="docs/authoring.md">Authoring reference</a>
 </p>
 
+<p align="center"><sub>Part of <a href="https://github.com/mcce-lab">MCCE Lab</a></sub></p>
+
 <p align="center">
-  <img alt="Use this template" src="https://img.shields.io/badge/GitHub-use%20this%20template-ff9f1c?style=flat-square&labelColor=1a1815">
-  <img alt="Runs offline" src="https://img.shields.io/badge/runtime%20requests-0-01ffcc?style=flat-square&labelColor=1a1815">
-  <img alt="Vite 8" src="https://img.shields.io/badge/Vite-8-c4a1ff?style=flat-square&labelColor=1a1815">
-  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-ffdc58?style=flat-square&labelColor=1a1815">
-  <img alt="Agent skills" src="https://img.shields.io/badge/Agent%20Skills-4%20skills-e63946?style=flat-square&labelColor=1a1815">
-  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-fff7e8?style=flat-square&labelColor=1a1815">
+  <img src="docs/media/hero.png" alt="The audience window and the presenter window side by side, in sync, with the presenting keys P, O, B, F, ? and PgDn, and no network needed" width="100%">
 </p>
 
 An offline, self-hosted HTML presentation kit and reusable repository template with a real presenter view. You write each slide

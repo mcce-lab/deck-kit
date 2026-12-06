@@ -6,8 +6,8 @@ agent to contribute. Please follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Before you start
 
-- Search existing [issues](https://github.com/KhaledSaeed18/deck-kit/issues) and
-  [pull requests](https://github.com/KhaledSaeed18/deck-kit/pulls) before opening a new one.
+- Search existing [issues](https://github.com/mcce-lab/deck-kit/issues) and
+  [pull requests](https://github.com/mcce-lab/deck-kit/pulls) before opening a new one.
 - Use the issue forms for bugs and feature requests. For documentation problems or usage
   questions, open a blank issue with the relevant file, command, and context.
 - Discuss substantial features or architecture changes in an issue before implementing them.

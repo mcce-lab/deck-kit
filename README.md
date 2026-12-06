@@ -246,7 +246,7 @@ First run of the browser tests: `pnpm exec playwright install chromium webkit`.
 ## Contributing and community
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, project rules, and validation before opening
-a pull request. Use the [issue forms](https://github.com/KhaledSaeed18/deck-kit/issues/new/choose)
+a pull request. Use the [issue forms](https://github.com/mcce-lab/deck-kit/issues/new/choose)
 for bug reports and feature requests. Participation follows our
 [Code of Conduct](CODE_OF_CONDUCT.md). Report vulnerabilities privately as described in
 [SECURITY.md](SECURITY.md).

@@ -3,6 +3,8 @@
 h1 { font-size: 104px; margin: 18px 0 14px; }
 h1 span { display: inline-block; background: var(--orange); padding: 0 14px 6px; border: var(--b); border-radius: 12px; box-shadow: var(--sh-lg); transform: rotate(-2deg); margin-left: -4px; }
 .tag { font-size: 25px; line-height: 1.35; font-weight: 600; max-width: 470px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand img { width: 52px; height: 52px; display: block; }
 .keys { display: flex; gap: 10px; margin-top: 30px; flex-wrap: wrap; }
 .stack { position: relative; height: 470px; }
 .win { position: absolute; width: 470px; overflow: hidden; }
@@ -19,7 +21,7 @@ h1 span { display: inline-block; background: var(--orange); padding: 0 14px 6px;
 </style></head><body>
 <div class="canvas">
   <div>
-    <span class="eyebrow">Offline HTML presentations</span>
+    <div class="brand"><img src="../../brand/deck-kit-icon.svg" alt=""><span class="eyebrow">Offline HTML presentations</span></div>
     <h1><span>deck-kit</span></h1>
     <p class="tag">Write slides as HTML. Present with a synced presenter view. Ship one file that runs with the network off.</p>
     <div class="keys"><span class="key">P</span><span class="key">O</span><span class="key">B</span><span class="key">F</span><span class="key">?</span><span class="key">PgDn</span></div>

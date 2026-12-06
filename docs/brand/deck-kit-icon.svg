@@ -1,0 +1,99 @@
+<svg
+  aria-label="deck-kit"
+  role="img"
+  viewBox="0 0 512 512"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <!-- Family frame: the tile, the four-node cross and the palette of the MCCE site's icon. -->
+  <rect
+    fill="#fff7e8"
+    height="480"
+    rx="70"
+    stroke="#1a1815"
+    stroke-width="18"
+    width="480"
+    x="16"
+    y="16"
+  />
+
+  <g stroke="#1a1815" stroke-linecap="square" stroke-width="16">
+    <line x1="256" x2="256" y1="256" y2="106" />
+    <line x1="256" x2="406" y1="256" y2="256" />
+    <line x1="256" x2="256" y1="256" y2="406" />
+    <line x1="256" x2="106" y1="256" y2="256" />
+  </g>
+
+  <rect
+    fill="#e63946"
+    height="70"
+    rx="14"
+    stroke="#1a1815"
+    stroke-width="12"
+    width="70"
+    x="221"
+    y="71"
+  />
+  <rect
+    fill="#ffdc58"
+    height="70"
+    rx="14"
+    stroke="#1a1815"
+    stroke-width="12"
+    width="70"
+    x="371"
+    y="221"
+  />
+  <rect
+    fill="#01ffcc"
+    height="70"
+    rx="14"
+    stroke="#1a1815"
+    stroke-width="12"
+    width="70"
+    x="221"
+    y="371"
+  />
+  <rect
+    fill="#c4a1ff"
+    height="70"
+    rx="14"
+    stroke="#1a1815"
+    stroke-width="12"
+    width="70"
+    x="71"
+    y="221"
+  />
+
+  <!-- This project's hub: a 16:9 slide with a title, a line of text and a point. -->
+  <rect
+    fill="#ff9f1c"
+    height="92"
+    rx="14"
+    stroke="#1a1815"
+    stroke-width="14"
+    width="156"
+    x="178"
+    y="210"
+  />
+  <g stroke="#1a1815" stroke-linecap="round" stroke-width="12">
+    <line x1="200" x2="270" y1="238" y2="238" />
+    <line x1="200" x2="246" y1="266" y2="266" />
+  </g>
+  <circle
+    cx="300"
+    cy="266"
+    fill="#fff7e8"
+    r="14"
+    stroke="#1a1815"
+    stroke-width="10"
+  />
+
+  <!-- This project's corner mark: play, for presenting. -->
+  <path
+    d="M384,60 L454,102 L384,144 Z"
+    fill="#01ffcc"
+    stroke="#1a1815"
+    stroke-linejoin="round"
+    stroke-width="10"
+  />
+</svg>
